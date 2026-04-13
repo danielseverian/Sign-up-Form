@@ -1,29 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="light">
 <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,
+opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="/index.css">
+    <script src="/script.js" defer></script>
+    <title>DevLinks</title>
 </head>
 <body>
-  <fieldset>
-  <legend>What would you like to drink?</legend>
-
-  <div>
-    <input type="radio" name="drink" id="coffee" value="coffee">
-    <label for="coffee">Coffee</label>
-  </div>
-
-  <div>
-    <input type="radio" name="drink" id="tea" value="tea">
-    <label for="tea">Tea</label>
-  </div>
-
-  <div>
-    <input type="radio" name="drink" id="soda" value="soda">
-    <label for="soda">Soda</label>
-  </div>
-</fieldset>
-  
+    <div id="container">
+        <div id="profile">
+            <img src="./assets/assets/avatar.png" alt="Daniel Severian em foto de perfil"/>
+            <p>@danielseverian</p>
+        </div>
+        <div id="switch">
+            <button onclick="toggleTheme()"></button>
+            <span></span>
+        </div>
+        <ul>
+            <li><a href="#" target="_blank">About me</a></li>
+            <li><a href="#" target="_blank">Projects</a></li>
+            <li><a href="#" target="_blank">Portfolio</a></li>
+            <li><a href="#" target="_blank">My LinkedIn</a></li>
+        </ul>    
+        <div id="social-links">
+            <a href="https://github.com/danielseverian" target="_blank">
+                <ion-icon name="logo-github"></ion-icon>
+            </a>
+            <a href="https://linkedin.com/in/danielseverian" target="_blank">
+                <ion-icon name="logo-linkedin"></ion-icon>
+            </a>
+            <a href="https://instagram.com/danielseverian" target="_blank">
+                <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+            
+        </div>
+        <footer>
+            <p>Feito com <ion-icon name="heart"></ion-icon> por Daniel Severian</p>
+        </footer>
+    </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
 </body>
+
+
 </html>
